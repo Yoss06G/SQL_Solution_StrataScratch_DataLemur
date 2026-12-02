@@ -18,8 +18,7 @@ PostgreSQL solutions to SQL interview exercises, organized by platform. Each fil
 sql-exercises/
 ├── README.md
 ├── datalemur/
-├── strata/        (coming soon)
-└── leetcode/      (maybe later)
+└── stratascratch/ 
 ```
 
 ## Conventions
