@@ -34,4 +34,4 @@ I am building my SQL skills toward data analyst and data engineering roles, with
 
 ## About
 
-[YOUR NAME] · Data Science student · [LinkedIn URL]
+Yoslava Gaófalo · Data Science student · https://www.linkedin.com/in/yoslava-gar%C3%B3falo-518a58258/
