@@ -1,0 +1,23 @@
+-- Platform:   DataLemur
+-- Problem:    Average Post Hiatus
+-- Link:       https://datalemur.com/questions/sql-average-post-hiatus-1
+-- Difficulty: Easy
+-- Techniques: CTE and Filtering
+-- Dialect:    PostgreSQL
+--
+-- Task (in my words): days from first post to last post in the year 2021
+for users with two or more posts.
+--
+-- Notes:
+--   * Use WHERE when doing single row filtering and HAVING (after the GROUP BY clause
+when doing aggregate filtering)
+-- CTEs allow you to simplify future queries and are really easy
+
+WITH two_more AS (SELECT user_id, COUNT(post_id) AS pp, EXTRACT(DAY FROM (MAX(post_date) - MIN(post_date))) AS days_between
+FROM posts
+WHERE EXTRACT(YEAR FROM post_date) = 2021
+GROUP BY user_id
+HAVING COUNT(post_id) >= 2)
+
+SELECT user_id, days_between
+FROM two_more;
