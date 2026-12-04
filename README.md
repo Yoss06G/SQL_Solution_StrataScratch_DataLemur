@@ -1,4 +1,4 @@
-# SQL Exercises
+# SQL Solution StrataScratch and DataLemur
 
 PostgreSQL solutions to SQL interview exercises, organized by platform. Each file records the technique used and the edge cases I found, not just the query.
 
